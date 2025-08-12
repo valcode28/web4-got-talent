@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./src/main.css">
+  <!-- <link href="./output.css" rel="stylesheet"> -->
+  <title>Web4 Got Talent</title>
+</head>
+
+<body>
+  <main class="center">
+    <div class="intro-container">
+      <p class="space">🎤Web4 Community • X Spaces</p>
+      <h1>Web4 Got Talent</h1>
+      <p class="subtitle">Music artists, rappers & musical talents — show your skills and win prizes. Event date: 27
+        August, Entry fee:
+        $5 USDC (Solana).</p>
+    </div>
+
+    <div class="layout mt-4">
+      <!-- left  -->
+      <section class="base">
+        <section class="participate">
+          <h2 style="color: #fff;">Who Can Participate?</h2>
+          <li>🎤 Music artists, vocalists, producers</li>
+          <li>🎙 Rapppers/spoken word</li>
+          <li>🎶 Any musical talent welcome</li>
+          <div class="flex gap column">
+            <div class="flex gap ">
+              <p class="space prize ">🏆Grand Prize: $60</p>
+              <p class="space prize">🥈1st Runner-up: $50</p>
+            </div>
+            <p class="space prize">🥉2nd Runner-up: $30</p>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="bold mt-8">How to Enter (2 steps)</h2>
+          <div class="steps">
+            <div class="flex gap">
+              <p  class="circle">1</p> Send $5 USDC (Solana) to the wallet below:
+            </div>
+            <div class="flex space-between steps one gap">
+              <input class="walletbox-input" type="text" value="6vx1cNgDYw79SKs8V6CZKr38X1fMK49tvWWgWLBCPg7"
+                id="walletAddress" readonly>
+              <button class="copybutton" onclick="copyWallet()">Copy</button>
+            </div>
+            <p>Use USDC on Solana. Save your transaction signature. </p>
+          </div>
+        </section>
+      </section>
+
+      <!-- right side -->
+      <section class="base flex column gap">
+        <h2>Quick Registration (optional)</h2>
+        <p>Prefer a quick form? Fill this and click Create Email-it opens a pre-filled email to finalize.</p>
+        <form action="" class="gap flex column">
+          <div class="container">
+            <label for="" class="column flex gap">Stage Name
+              <input type="text" placeholder="e.g jipjik">
+            </label>
+            <label for="" class="column flex gap">x-(Twitter) Handle
+              <input type="text" placeholder="@user">
+            </label>
+          </div>
+          <div class="container mt-4">
+            <label for="" class="column flex gap">Category
+              <select name="" id="">
+                <option value="">Music artists</option>
+                <option value="">vocalists</option>
+                <option value="">producer</option>
+                <option value="">Rapppers</option>
+                <option value="">spoken word</option>
+                <option value="">Any musical talent</option>
+              </select>
+            </label>
+            <label for="" class="column flex gap"> Transaction signature (USDC on solana)
+              <input type="text" placeholder="mny4v5">
+            </label>
+          </div>
+          <div class="flex column gap">
+            <label for="">
+              Domo link (optional)
+              <input type="text" placeholder="SoundCloud, YouTube, Audius etc." class="column flex gap">
+            </label>
+            <button class="create-button">Create Email</button>
+            <p>Email goes to the organizer to reserve your slot.</p>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script src="./src/main.js"></script>
+</body>
+
+</html>

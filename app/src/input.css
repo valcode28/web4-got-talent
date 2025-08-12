@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+    --color-fore: ;
+    --color-blue: #01366A;
+    --color-sky: #FFFFF4;
+    --color-aqua: #F1FFFF;
+    --color-sea: #82F5FA;
+    --color-base: #072E65;
+}

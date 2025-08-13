@@ -85,7 +85,7 @@ main {
 .steps {
     box-shadow: 0 0 3px var(--sky);
     border-radius: 1rem;
-    width: 100%;
+    width: fit-content;
     padding: 1.4rem;
     margin-top: 10px;
 }
